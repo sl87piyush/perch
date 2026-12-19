@@ -64,6 +64,7 @@ fi
 mkdir -p "$APP_CONTENTS/MacOS" "$APP_CONTENTS/Resources"
 rm -f "$APP_BINARY"
 cp "$BUILD_BINARY" "$APP_BINARY"
+cp "$ROOT_DIR/LICENSE" "$APP_CONTENTS/Resources/LICENSE"
 rm -f "$APP_CONTENTS/Resources/Perch.icns"
 ICON_SOURCE="$ROOT_DIR/Resources/Perch.png"
 ICON_BUILD="$(mktemp -d)"
@@ -80,8 +81,8 @@ cat > "$APP_CONTENTS/Info.plist" <<PLIST
     <key>CFBundleName</key><string>$APP_NAME</string>
     <key>CFBundleDisplayName</key><string>$APP_NAME</string>
     <key>CFBundlePackageType</key><string>APPL</string>
-    <key>CFBundleShortVersionString</key><string>1.0</string>
-    <key>CFBundleVersion</key><string>2</string>
+    <key>CFBundleShortVersionString</key><string>1.1</string>
+    <key>CFBundleVersion</key><string>3</string>
     <key>CFBundleIconFile</key><string>Perch-Bird.icns</string>
     <key>LSMinimumSystemVersion</key><string>14.0</string>
     <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>

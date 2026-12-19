@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171A20">
-  <meta name="description" content="Perch is a native macOS launcher that puts your favorite apps, files, folders, and websites one shortcut away.">
+  <meta name="description" content="Perch is a free and open-source macOS launcher that puts your favorite apps, files, folders, and websites one shortcut away.">
   <meta property="og:title" content="Perch for Mac">
   <meta property="og:description" content="Launch your favorites from a customizable radial menu.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://sl87piyush.github.io/perch/assets/wheel.png">
   <link rel="icon" href="assets/perch.png" type="image/png">
+  <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
   <title>Perch for Mac — Your favorites, one shortcut away</title>
 </head>
@@ -25,6 +26,10 @@
         <a href="#features">Features</a>
         <a href="#install">Installation</a>
         <a class="github" href="https://github.com/sl87piyush/perch">GitHub <span aria-hidden="true">↗</span></a>
+        <div class="theme-switch" role="group" aria-label="Appearance" hidden>
+          <button type="button" data-set-theme="day" aria-pressed="false">Day</button>
+          <button type="button" data-set-theme="night" aria-pressed="false">Night</button>
+        </div>
       </div>
     </nav>
   </header>
@@ -32,15 +37,16 @@
   <main id="main">
     <section class="wrap hero" aria-labelledby="hero-title">
       <div class="hero-copy">
+        <a class="open-source" href="https://github.com/sl87piyush/perch/blob/main/LICENSE">Free and open source <span aria-hidden="true">↗</span></a>
         <h1 id="hero-title">Your favorites,<br> <em>one shortcut away.</em></h1>
         <p>Perch opens a radial menu of your favorite apps, folders, files, and websites from anywhere on your Mac.</p>
         <div class="hero-actions">
-          <a class="download" href="https://github.com/sl87piyush/perch/releases/download/v1.0.0/Perch-1.0-arm64.dmg">
+          <a class="download" href="https://github.com/sl87piyush/perch/releases/download/v1.1.0/Perch-1.1-arm64.dmg">
             <span aria-hidden="true">↓</span> Download for Mac
           </a>
-          <a class="release-link" href="https://github.com/sl87piyush/perch/releases/tag/v1.0.0">Release notes <span aria-hidden="true">↗</span></a>
+          <a class="release-link" href="https://github.com/sl87piyush/perch/releases/tag/v1.1.0">Release notes <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="compatibility">Version 1.0 <span aria-hidden="true">·</span> macOS 14+ <span aria-hidden="true">·</span> Apple silicon</p>
+        <p class="compatibility">Version 1.1 <span aria-hidden="true">·</span> macOS 14+ <span aria-hidden="true">·</span> Apple silicon</p>
       </div>
       <figure class="hero-art">
         <div class="orbit" aria-hidden="true"></div>
@@ -74,7 +80,7 @@
       </div>
       <div class="instructions">
         <ol>
-          <li>Download and open <strong>Perch-1.0-arm64.dmg</strong>.</li>
+          <li>Download and open <strong>Perch-1.1-arm64.dmg</strong>.</li>
           <li>Drag <strong>Perch</strong> into <strong>Applications</strong> and open it from Finder.</li>
           <li>Press <kbd aria-label="Control">⌃</kbd> <kbd aria-label="Option">⌥</kbd> <kbd>Space</kbd> to open the wheel.</li>
         </ol>
@@ -85,7 +91,10 @@
 
   <footer class="wrap footer">
     <a class="wordmark" href="#" aria-label="Perch home"><img src="assets/perch.png" width="33" height="33" alt=""> Perch</a>
-    <a href="https://github.com/sl87piyush/perch/issues">Report an issue <span aria-hidden="true">↗</span></a>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/sl87piyush/perch/issues">Report an issue <span aria-hidden="true">↗</span></a>
+    </div>
   </footer>
 </body>
 </html>

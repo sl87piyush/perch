@@ -5,7 +5,7 @@ import OSLog
 import ServiceManagement
 
 enum StudioTab: String, CaseIterable, Identifiable {
-    case wheel = "Wheel", preferences = "Preferences", shortcuts = "Shortcuts"
+    case wheel = "Wheel", preferences = "Preferences", shortcuts = "Shortcuts", about = "About"
     var id: Self { self }
 
     var icon: String {
@@ -13,6 +13,7 @@ enum StudioTab: String, CaseIterable, Identifiable {
         case .wheel: "circle.dotted.circle"
         case .preferences: "slider.horizontal.3"
         case .shortcuts: "command"
+        case .about: "info.circle"
         }
     }
 }

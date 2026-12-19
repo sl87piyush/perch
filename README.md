@@ -1,16 +1,16 @@
 # Perch for Mac
 
-A native radial launcher that puts apps, files, folders, and websites one shortcut away.
+A free and open-source radial launcher that puts apps, files, folders, and websites one shortcut away.
 
-[Website](https://sl87piyush.github.io/perch/) · [Download v1.0](https://github.com/sl87piyush/perch/releases/tag/v1.0.0) · [Report an issue](https://github.com/sl87piyush/perch/issues)
+[Website](https://sl87piyush.github.io/perch/) · [Download v1.1](https://github.com/sl87piyush/perch/releases/tag/v1.1.0) · [Report an issue](https://github.com/sl87piyush/perch/issues)
 
 <img src="docs/assets/wheel.png" width="380" alt="Perch's Obsidian Glass launch wheel with Finder selected">
 
 ## Install
 
-Perch 1.0 requires an Apple silicon Mac with macOS 14 or later. Download `Perch-1.0-arm64.dmg` from [Releases](https://github.com/sl87piyush/perch/releases/latest), open it, and drag **Perch** into **Applications**.
+Perch 1.1 requires an Apple silicon Mac with macOS 14 or later. Download `Perch-1.1-arm64.dmg` from [Releases](https://github.com/sl87piyush/perch/releases/latest), open it, and drag **Perch** into **Applications**.
 
-The first release uses an ad hoc signature. Apple has yet to notarize it, so macOS may show an unidentified-developer warning. [Read Apple’s guidance](https://support.apple.com/en-us/102445).
+The current release uses an ad hoc signature. Apple has yet to notarize it, so macOS may show an unidentified-developer warning. [Read Apple’s guidance](https://support.apple.com/en-us/102445).
 
 ## Use Perch
 
@@ -30,3 +30,7 @@ With Xcode or the macOS Command Line Tools installed, run:
 ```
 
 The script stages and opens `dist/Perch.app`. Pass `--build` to stage the app without opening it. The static website lives in `docs/`.
+
+## License
+
+Perch is available under the [MIT License](LICENSE). Read the [privacy policy](https://sl87piyush.github.io/perch/privacy.html).

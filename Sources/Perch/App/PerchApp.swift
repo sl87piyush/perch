@@ -13,6 +13,9 @@ struct PerchApp: App {
         .defaultSize(width: 930, height: 652)
         .windowResizability(.contentMinSize)
         .commands {
+            CommandGroup(replacing: .appInfo) {
+                Button("About Perch") { delegate.controller.showStudio(.about) }
+            }
             CommandGroup(replacing: .newItem) {
                 Button("Open Perch") { delegate.controller.showStudio() }
                 Button("Open Wheel") { delegate.controller.toggleWheel() }

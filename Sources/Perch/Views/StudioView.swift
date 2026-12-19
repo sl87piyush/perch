@@ -13,6 +13,7 @@ struct StudioView: View {
                 case .wheel: WheelStudio(controller: controller)
                 case .preferences: PreferencesView(controller: controller)
                 case .shortcuts: ShortcutsView(controller: controller)
+                case .about: AboutView()
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
