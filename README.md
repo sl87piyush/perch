@@ -4,7 +4,15 @@ A free and open-source radial launcher that puts apps, files, folders, and websi
 
 [Website](https://sl87piyush.github.io/perch/) · [Download v1.1](https://github.com/sl87piyush/perch/releases/tag/v1.1.0) · [Report an issue](https://github.com/sl87piyush/perch/issues)
 
-<img src="docs/assets/wheel.png" width="380" alt="Perch's Obsidian Glass launch wheel with Finder selected">
+## Demo and screenshots
+
+[Watch the Perch demo (11 seconds)](https://sl87piyush.github.io/perch/assets/demo/perch-demo.mp4). See the Obsidian Glass wheel open on the desktop and switch between pinned shortcuts and apps.
+
+![Perch Wheel tab showing the live radial launcher preview and pinned shortcuts](docs/assets/demo/wheel.png)
+
+| Preferences | Keyboard shortcuts |
+| --- | --- |
+| ![Perch Preferences showing the live wheel preview and appearance sliders](docs/assets/demo/preferences.png) | ![Perch Shortcuts showing keyboard commands for wheel navigation and actions](docs/assets/demo/shortcuts.png) |
 
 ## Install
 
