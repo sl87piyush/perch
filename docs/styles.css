@@ -9,7 +9,8 @@
   --ink: var(--primary-text);
   --accent-ink: var(--lavender-accent);
   --muted: #bbc0ce;
-  --surface: rgb(53 57 69 / 54%);
+  --surface: #262933;
+  --control-border: var(--silver-border);
   --orbital-halo: rgb(169 184 255 / 20%);
   --rule: rgb(133 139 156 / 30%);
   font-family: "Avenir Next", Avenir, system-ui, sans-serif;
@@ -24,6 +25,7 @@
   --accent-ink: #414b91;
   --muted: #4d5265;
   --surface: #e9eaf3;
+  --control-border: #747c93;
   --rule: rgb(53 57 69 / 22%);
   --orbital-halo: rgb(169 184 255 / 38%);
 }
@@ -48,14 +50,14 @@ h1, h2, h3 { margin: 0; }
   width: 40px;
   height: 40px;
   padding: 0;
-  border: 1px solid var(--rule);
+  border: 1px solid var(--control-border);
   border-radius: 9px;
   background: var(--surface);
   color: var(--ink);
   cursor: pointer;
 }
 .theme-toggle[hidden] { display: none; }
-.theme-toggle:hover { border-color: var(--silver-border); color: var(--accent-ink); }
+.theme-toggle:hover { border-color: var(--accent-ink); color: var(--accent-ink); }
 .theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .theme-toggle .theme-moon, [data-theme="day"] .theme-toggle .theme-sun { display: none; }
 [data-theme="day"] .theme-toggle .theme-moon { display: block; }
@@ -103,7 +105,7 @@ h3 { font-size: 1.17rem; letter-spacing: -.02em; }
 .footer { border-top: 1px solid var(--rule); min-height: 91px; }
 .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 22px; }
 .policy { max-width: 720px; min-height: 60vh; padding-block: 55px; }
-.policy h1 { font-size: clamp(2.6rem, 6vw, 4rem); letter-spacing: -.065em; }
+.policy h1 { font-size: clamp(2.4rem, 5.5vw, 3.75rem); letter-spacing: -.048em; line-height: 1.08; }
 .policy h2 { font-size: 1.35rem; letter-spacing: -.02em; margin-top: 26px; margin-bottom: 7px; }
 .policy p { max-width: 62ch; }
 .policy a { color: var(--accent-ink); text-decoration: underline; }
@@ -129,7 +131,7 @@ h3 { font-size: 1.17rem; letter-spacing: -.02em; }
 }
 @media (max-width: 475px) {
   .nav { flex-wrap: wrap; gap: 9px; padding-block: 12px; }
-  .nav-links { justify-content: space-between; width: 100%; }
+  .nav-links:not(.policy-nav) { justify-content: space-between; width: 100%; }
 }
 @media (max-width: 350px) {
   .nav-links { gap: 8px; }
