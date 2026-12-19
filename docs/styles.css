@@ -40,10 +40,25 @@ h1, h2, h3 { margin: 0; }
 .skip-link { position: absolute; top: 12px; left: 12px; z-index: 2; transform: translateY(-150%); background: var(--page); padding: 10px; }
 .skip-link:focus { transform: translateY(0); }
 
-.theme-switch { display: inline-flex; padding: 3px; gap: 2px; border: 1px solid var(--rule); border-radius: 9px; background: var(--surface); }
-.theme-switch[hidden] { display: none; }
-.theme-switch button { appearance: none; border: 0; border-radius: 6px; background: transparent; color: var(--muted); font: inherit; font-size: .8rem; font-weight: 650; padding: 5px 8px; cursor: pointer; }
-.theme-switch button[aria-pressed="true"] { background: var(--lavender-accent); color: var(--graphite); }
+.theme-toggle {
+  appearance: none;
+  display: inline-grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid var(--rule);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { border-color: var(--silver-border); color: var(--accent-ink); }
+.theme-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle .theme-moon, [data-theme="day"] .theme-toggle .theme-sun { display: none; }
+[data-theme="day"] .theme-toggle .theme-moon { display: block; }
 .site-header { border-bottom: 1px solid var(--rule); }
 .nav, .footer { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .nav { min-height: 79px; }
